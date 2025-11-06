@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".UserActivity"
+    android:background="@color/white">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/myToolbar4"
+        android:layout_width="411dp"
+        android:layout_height="wrap_content"
+        android:background="#9C27B0"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:title="ENGELSİZ DURAK"
+        app:titleTextColor="#FFEB3B">
+
+    </androidx.appcompat.widget.Toolbar>
+
+    <Button
+        android:id="@+id/durakOne"
+        android:visibility="invisible"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:background="@drawable/button_background"
+        android:text="Ada hastanesi"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4" />
+
+    <Button
+        android:id="@+id/durakTwo"
+        android:visibility="invisible"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:background="@drawable/button_background"
+        android:text="Sanayi"
+        app:layout_constraintStart_toEndOf="@+id/durakOne"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4" />
+
+    <Button
+        android:id="@+id/durakThree"
+        android:visibility="invisible"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:background="@drawable/button_background"
+        android:text="sütlaş yeni yol"
+        app:layout_constraintStart_toEndOf="@+id/durakTwo"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4" />
+
+    <Button
+        android:id="@+id/durakFour"
+        android:visibility="invisible"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:background="@drawable/button_background"
+        android:text="sokak başı çınarlar"
+        app:layout_constraintStart_toEndOf="@+id/durakThree"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4" />
+
+    <Button
+        android:id="@+id/durakFive"
+        android:visibility="invisible"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:background="@drawable/button_background"
+        android:text="mal pazarı"
+        app:layout_constraintStart_toEndOf="@+id/durakFour"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4"/>
+
+    <Button
+        android:id="@+id/durakSix"
+        android:visibility="invisible"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:background="@drawable/button_background"
+        android:text="hükümet konağı"
+        app:layout_constraintStart_toEndOf="@+id/durakFive"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4"/>
+
+    <Button
+        android:id="@+id/durakSeven"
+        android:visibility="invisible"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:background="@drawable/button_background"
+        android:text="devlet hastanesi"
+        app:layout_constraintStart_toEndOf="@+id/durakSix"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4" />
+
+    <Button
+        android:id="@+id/durakEight"
+        android:visibility="invisible"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:background="@drawable/button_background"
+        android:text="terminal"
+        app:layout_constraintStart_toEndOf="@+id/durakSeven"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4" />
+
+    <Button
+        android:id="@+id/durakNine"
+        android:visibility="invisible"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:background="@drawable/button_background"
+        android:text="üniversite"
+        app:layout_constraintStart_toEndOf="@+id/durakEight"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4"/>
+
+    <Button
+        android:id="@+id/durakTen"
+        android:visibility="invisible"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:background="@drawable/button_background"
+        android:text="yalı köy"
+        app:layout_constraintStart_toEndOf="@+id/durakNine"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4" />
+
+    <Button
+        android:id="@+id/durakEleven"
+        android:visibility="invisible"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:background="@drawable/button_background"
+        android:text="bulancak durağı"
+        app:layout_constraintStart_toEndOf="@+id/durakTen"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4" />
+
+    <Button
+        android:id="@+id/durakTwelve"
+        android:visibility="invisible"
+        android:layout_width="1dp"
+        android:layout_height="1dp"
+        android:background="@drawable/button_background"
+        android:text="debboy"
+        app:layout_constraintStart_toEndOf="@+id/durakEleven"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4" />
+
+
+
+    <Button
+        android:id="@+id/tssSpeakButton"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginVertical="5dp"
+        android:layout_marginHorizontal="5dp"
+        android:background="@drawable/button_background"
+
+        android:text="DİNLE"
+        android:textSize="60sp"
+        app:layout_constraintTop_toBottomOf="@+id/myToolbar4"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
